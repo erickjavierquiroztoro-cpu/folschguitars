@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Folsch Guitars — Guitarras y bajos modernos hechos en Chile</title>
+  <meta name="description"
+    content="Guitarras y bajos eléctricos hechos en Chile. Sonido moderno, diseño propio, una guitarra a la vez.">
+  <meta name="theme-color" content="#17140f">
+  <link rel="canonical" href="https://folschguitars.cl/">
+
+  <!-- Compartir en redes (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Folsch Guitars">
+  <meta property="og:title" content="Folsch Guitars — Guitarras y bajos modernos hechos en Chile">
+  <meta property="og:description"
+    content="Guitarras y bajos eléctricos hechos en Chile. Sonido moderno, diseño propio, una guitarra a la vez.">
+  <meta property="og:url" content="https://folschguitars.cl/">
+  <meta property="og:image" content="https://folschguitars.cl/assets/img/og-folsch.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Guitarra Folsch con sistema Toneshift, headless de siete cuerdas, acabado cobre con módulo de fibra de carbono">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://folschguitars.cl/assets/img/og-folsch.jpg">
+
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.folschReady)document.documentElement.classList.remove('js')},4000);</script>
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/orbitron-latin-800-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/guitarras/aresbackground.webp">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/folsch_aguila_plateada.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicStore",
+  "name": "Folsch Guitars",
+  "url": "https://folschguitars.cl/",
+  "image": "https://folschguitars.cl/assets/img/og-folsch.jpg",
+  "logo": "https://folschguitars.cl/assets/img/folsch_aguila_plateada.svg",
+  "description": "Luthería chilena: guitarras y bajos eléctricos de diseño propio, hechos a pedido.",
+  "email": "folschguitars@gmail.com",
+  "telephone": "+56958247865",
+  "address": { "@type": "PostalAddress", "addressLocality": "La Florida", "addressRegion": "Santiago", "addressCountry": "CL" },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/folschguitars/",
+    "https://www.youtube.com/channel/UCXtQvtCIPUrn4WBowj5CB6w"
+  ]
+}
+</script>
+</head>
+
+<body>
+
+  <!-- Degradado compartido por los botones con borde animado (.btn-line) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="btn-line-grad">
+        <stop offset="0%" stop-color="#0096b8"></stop>
+        <stop offset="100%" stop-color="#4cd0ea"></stop>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="Folsch Guitars — Inicio">
+        <img src="assets/img/folsch_aguila_plateada.svg" alt="" class="brand-logo" width="37" height="42">
+        <span class="brand-word">Folsch</span>
+      </a>
+
+      <!-- Navbar -->
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#acerca-de">Acerca de</a></li>
+          <li><a href="#guitarra-modular">Toneshift</a></li>
+          <li><a href="web/artistas.html">Artistas</a></li>
+          <li class="has-dropdown">
+            <button class="dropdown-trigger" id="dropdown-trigger-guitarras" aria-expanded="false"
+              aria-controls="dropdown-menu-guitarras">
+              Guitarras
+              <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="dropdown-menu-guitarras">
+              <li><a href="#guitarra-classic">Classic</a></li>
+              <li><a href="#guitarra-spinal">Spinal</a></li>
+              <li><a href="#guitarra-core">Core</a></li>
+              <li><a href="#guitarra-headless">Headless</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <button class="dropdown-trigger" id="dropdown-trigger-bajos" aria-expanded="false"
+              aria-controls="dropdown-menu-bajos">
+              Bajos
+              <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="dropdown-menu-bajos">
+              <li><a href="#bajo-classic">Classic</a></li>
+              <li><a href="#bajo-regular-scale">Regular Scale</a></li>
+              <li><a href="#bajo-long-scale">Long Scale</a></li>
+            </ul>
+          </li>
+          <li><a href="#contacto" class="btn-line btn-line--nav"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" pathLength="100"></rect></svg><span>Contacto</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow" data-reveal>hecho en Chile</p>
+        <h1 class="hero-title"><span class="sr-only">Folsch Guitars: guitarras y bajos hechos en Chile. </span>Moderno<br>Innovador</h1>
+        <p class="hero-sub" data-reveal>Guitarras y bajos eléctricos, confeccionados para músicos exigentes.</p>
+        <div class="hero-actions" data-reveal>
+          <a href="#modelos-guitarras" class="btn-line"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" pathLength="100"></rect></svg><span>Ver modelos</span></a>
+          <a href="#contacto" class="btn-line"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" pathLength="100"></rect></svg><span>Escríbenos</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACERCA DE -->
+    <section class="about" id="acerca-de">
+      <div class="wrap about-grid">
+        <div class="about-media" data-reveal>
+          <img src="assets/img/guitarras/lux.webp" alt="Guitarra Folsch en el taller" width="1086" height="1398"
+            loading="lazy" decoding="async">
+        </div>
+        <div class="about-copy" data-reveal>
+          <p class="fret-marker">El taller</p>
+          <h2>La evolución de tu instrumento.</h2>
+          <p>En Folsch Guitars unimos luthería, diseño y tecnología para crear guitarras y bajos pensados para el músico
+            actual.
+            Desde la precisión del CNC hasta los módulos intercambiables, nuestra visión es construir instrumentos con
+            identidad, comodidad y libertad para explorar nuevos sonidos.</p>
+          <a href="#contacto" class="link-arrow">Conversemos sobre tu guitarra →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TONESHIFT (guitarra modular) -->
+    <section class="modular" id="guitarra-modular" aria-labelledby="modular-title">
+
+      <!-- 1. Presentación -->
+      <div class="wrap modular-intro">
+        <p class="fret-marker" data-reveal>Toneshift</p>
+        <h2 id="modular-title" data-reveal>Una guitarra.<br>Múltiples sonidos.</h2>
+        <p class="modular-lead" data-reveal>Un innovador sistema de módulos <b>intercambiables</b> que permite transformar completamente la configuración de cápsulas de tu guitarra en segundos. Pasa de sonidos clásicos a modernos sin cambiar de instrumento, explorando nuevas posibilidades sonoras con total libertad.</p>
+      </div>
+
+      <!-- 2. Imagen principal a todo el ancho -->
+      <figure class="modular-stage" data-reveal>
+        <img src="assets/img/modular/modular-hero.webp"
+          alt="Guitarra Folsch con sistema Toneshift: headless de siete cuerdas, acabado cobre metalizado y módulo de fibra de carbono"
+          width="1584" height="672" decoding="async">
+      </figure>
+
+      <!-- 3. Tres ideas -->
+      <div class="wrap">
+        <ol class="modular-points">
+          <li data-reveal>
+            <span class="point-num">01</span>
+            <h3>Módulos intercambiables</h3>
+            <p>Transforma tu sonido con configuraciones completas de cápsulas y controles. Múltiples posibilidades en un solo instrumento.</p>
+          </li>
+          <li data-reveal>
+            <span class="point-num">02</span>
+            <h3>Diseño de precisión</h3>
+            <p>Cada módulo combina tecnología, precisión y una estética moderna, ofreciendo una integración perfecta con el instrumento.</p>
+          </li>
+          <li data-reveal>
+            <span class="point-num">03</span>
+            <h3>Libertad sonora</h3>
+            <p>Explora nuevas identidades musicales sin cambiar de guitarra. Un sistema diseñado para evolucionar junto a tu sonido.</p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- 4. Los módulos -->
+      <div class="wrap modular-modules">
+        <div class="modular-modules-head" data-reveal>
+          <p class="fret-marker">Los módulos</p>
+          <h3>Cambia el módulo,<br>no la guitarra.</h3>
+        </div>
+
+        <figure class="modular-pair" data-reveal>
+          <img src="assets/img/modular/modulos-par.webp"
+            alt="Dos módulos de fibra de carbono lado a lado: uno con tres pastillas single y otro con dos humbucker"
+            width="1800" height="797" loading="lazy" decoding="async">
+          <figcaption>
+            <span><b>Módulo single</b>Tres pastillas, selector de palanca.</span>
+            <span><b>Módulo humbucker</b>Dos pastillas, selector de tres posiciones.</span>
+          </figcaption>
+        </figure>
+
+        <p class="modular-note">Imágenes referenciales de los módulos.</p>
+      </div>
+
+      <!-- 5. Encargo -->
+      <div class="modular-order">
+        <img src="assets/img/modular/modular-taller.webp" alt="" width="1584" height="672" loading="lazy"
+          decoding="async">
+        <div class="wrap modular-order-inner" data-reveal>
+          <p class="fret-marker">Por encargo</p>
+          <h3>Tu Toneshift,<br>a tu medida.</h3>
+          <p>Cada una se fabrica a pedido. Cuéntanos qué tienes en mente y la diseñamos juntos.</p>
+          <div class="hero-actions">
+            <a href="#contacto" data-prefill="Hola, me interesa encargar una guitarra con sistema Toneshift. Me gustaría conocer opciones, plazos y valores." class="btn-line"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" pathLength="100"></rect></svg><span>Solicitar la mía</span></a>
+            <a href="https://wa.me/56958247865?text=Hola%2C%20me%20interesa%20encargar%20una%20guitarra%20Folsch%20con%20sistema%20Toneshift" target="_blank" rel="noopener noreferrer" class="btn-line"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" pathLength="100"></rect></svg><span>WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MODELOS GUITARRAS -->
+    <section class="models" id="modelos-guitarras">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="fret-marker">Modelos</p>
+          <h2>Guitarras</h2>
+          <p class="section-sub">Sonido moderno y diseño minimalista. Cada modelo se puede ajustar a pedido: madera,
+            color, electrónica, etc.</p>
+        </div>
+
+        
+
+        <div class="models-grid">
+          <article class="model-card" id="guitarra-classic" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/guitarra-classic-800.webp"
+                srcset="assets/img/modelos/guitarra-classic-480.webp 480w, assets/img/modelos/guitarra-classic-800.webp 800w, assets/img/modelos/guitarra-classic-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Guitarra Folsch Classic de siete cuerdas, headless, acabado lila mate con dos humbucker" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i></span>
+              <h3>Classic</h3>
+              <p>Versatilidad y equilibrio para explorar cualquier estilo musical. Un diseño que combina comodidad, precisión y personalidad.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por la guitarra Classic" data-prefill="Hola, quiero consultar por la guitarra Classic de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+
+          <article class="model-card" id="guitarra-spinal" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/guitarra-spinal-800.webp"
+                srcset="assets/img/modelos/guitarra-spinal-480.webp 480w, assets/img/modelos/guitarra-spinal-800.webp 800w, assets/img/modelos/guitarra-spinal-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Guitarra Folsch Spinal, acabado naranja con calados en el cuerpo" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i><i></i></span>
+              <h3>Spinal</h3>
+              <p>Diseñada para guitarristas que buscan velocidad y precisión. Comodidad y acceso total para ejecutar las técnicas más exigentes.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por la guitarra Spinal" data-prefill="Hola, quiero consultar por la guitarra Spinal de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+
+          <article class="model-card" id="guitarra-core" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/guitarra-core-800.webp"
+                srcset="assets/img/modelos/guitarra-core-480.webp 480w, assets/img/modelos/guitarra-core-800.webp 800w, assets/img/modelos/guitarra-core-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Guitarra Folsch Core, acabado morado oscuro con calados en ambos costados" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>Core</h3>
+              <p>Potencia y definición para el metal moderno, djent y afinaciones graves. Diseñada para ofrecer agresividad y control.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por la guitarra Core" data-prefill="Hola, quiero consultar por la guitarra Core de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+
+          <article class="model-card" id="guitarra-headless" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/guitarra-headless-800.webp"
+                srcset="assets/img/modelos/guitarra-headless-480.webp 480w, assets/img/modelos/guitarra-headless-800.webp 800w, assets/img/modelos/guitarra-headless-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Guitarra Folsch Headless de siete cuerdas, acabado azul metalizado" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots model-dots--double" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <h3>Headless</h3>
+              <p>Diseño compacto, ergonómico y ligero. Toda la potencia del metal moderno en un instrumento más cómodo y fácil de transportar.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por la guitarra Headless" data-prefill="Hola, quiero consultar por la guitarra Headless de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELOS DE BAJOS -->
+    <section class="models" id="modelos-bajos">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="fret-marker">Modelos</p>
+          <h2>Bajos</h2>
+          <p class="section-sub">4, 5 y 6 cuerdas pensados para el músico moderno: rango extendido, respuesta rápida y
+            un carácter que se adapta del rock al metal técnico.</p>
+        </div>
+
+        <div class="models-grid models-grid--bajos">
+          <article class="model-card" id="bajo-classic" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/bajo-classic-800.webp"
+                srcset="assets/img/modelos/bajo-classic-480.webp 480w, assets/img/modelos/bajo-classic-800.webp 800w, assets/img/modelos/bajo-classic-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Bajo Folsch Classic de cinco cuerdas, headless, acabado rojo moteado" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i></span>
+              <h3>Classic</h3>
+              <p>Sonido tradicional con la versatilidad de la luthería moderna. Un diseño cómodo y equilibrado, ideal para cualquier género musical.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por el bajo Classic" data-prefill="Hola, quiero consultar por el bajo Classic de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+
+          <article class="model-card" id="bajo-regular-scale" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/bajo-regular-scale-800.webp"
+                srcset="assets/img/modelos/bajo-regular-scale-480.webp 480w, assets/img/modelos/bajo-regular-scale-800.webp 800w, assets/img/modelos/bajo-regular-scale-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Bajo Folsch Regular Scale de cinco cuerdas, acabado morado moteado" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i><i></i></span>
+              <h3>Regular Scale</h3>
+              <p>Versatilidad y equilibrio para explorar cualquier estilo musical. Comodidad, definición y un sonido adaptable a cada bajista.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por el bajo Regular Scale" data-prefill="Hola, quiero consultar por el bajo Regular Scale de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+
+          <article class="model-card" id="bajo-long-scale" data-reveal>
+            <div class="model-media">
+              <img src="assets/img/modelos/bajo-long-scale-800.webp"
+                srcset="assets/img/modelos/bajo-long-scale-480.webp 480w, assets/img/modelos/bajo-long-scale-800.webp 800w, assets/img/modelos/bajo-long-scale-1200.webp 1200w"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 25vw"
+                alt="Bajo Folsch Long Scale de cinco cuerdas, acabado azul moteado" width="800" height="1067" loading="lazy" decoding="async">
+            </div>
+            <div class="model-body">
+              <span class="model-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>Long Scale</h3>
+              <p>Diseñado para afinaciones graves y máxima definición. Mayor tensión y claridad para los estilos más exigentes del metal moderno.</p>
+              <a href="#contacto" class="link-arrow" aria-label="Consultar por el bajo Long Scale" data-prefill="Hola, quiero consultar por el bajo Long Scale de Folsch. ¿Me pueden contar sobre opciones, plazos y valores?">Consultar →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="wrap contact-grid">
+        <div class="contact-form-wrap" data-reveal>
+          <p class="fret-marker">Contacto</p>
+          <h2>Contáctanos</h2>
+          <p class="section-sub">Cuéntanos qué guitarra tienes en mente y te respondemos directo a tu correo.</p>
+
+          <!-- Envío del formulario: Web3Forms (ver README). La clave access_key es pública por diseño. -->
+          <form class="contact-form" id="contact-form" data-endpoint="https://api.web3forms.com/submit" data-hcaptcha-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" novalidate>
+            <input type="hidden" name="access_key" value="03293fe6-b481-408a-9805-2a1a1672e581">
+            <input type="hidden" name="subject" value="Nueva consulta desde folschguitars">
+            <!-- Anti-spam: campo trampa que las personas no ven -->
+            <input type="text" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-group">
+              <label for="name">Nombre <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" minlength="2"
+                maxlength="60" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email"
+                maxlength="100" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" name="phone" placeholder="912345678" autocomplete="tel-national"
+                inputmode="numeric" maxlength="11">
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué buscas..."
+                maxlength="1000"></textarea>
+              <p class="char-count" id="message-count">0 / 1000</p>
+            </div>
+            <!-- Verificación anti-spam hCaptcha: se activa poniendo la clave pública en data-hcaptcha-sitekey del <form> -->
+            <div class="h-captcha-slot" id="hcaptcha-slot"></div>
+            <p class="form-privacy">Usaremos tus datos solo para responder tu consulta. Más información en nuestra
+              <a href="web/privacidad.html">política de privacidad</a>.</p>
+            <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="contact-info" data-reveal>
+          <h3>Información de contacto</h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Correo</span>
+              <a href="mailto:folschguitars@gmail.com">folschguitars@gmail.com</a>
+            </li>
+            <li>
+              <span class="info-label">Teléfono / WhatsApp</span>
+              <div class="social-links">
+                <a href="tel:+56958247865">+56 9 5824 7865</a>
+                <a href="https://wa.me/56958247865?text=Hola%2C%20quiero%20consultar%20por%20una%20guitarra%20Folsch"
+                  target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+              </div>
+            </li>
+            <li>
+              <span class="info-label">Ubicación</span>
+              <span>La Florida, Santiago, Chile</span>
+            </li>
+            <li>
+              <span class="info-label">Redes Sociales</span>
+              <div class="social-links">
+                <a href="https://www.instagram.com/folschguitars/" target="_blank"
+                  rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/channel/UCXtQvtCIPUrn4WBowj5CB6w" target="_blank"
+                  rel="noopener noreferrer">YouTube</a>
+              </div>
+            </li>
+          </ul>
+          <p class="info-note"><b>(Visitas con previa coordinación)</b><br>Horario de atención: lunes a viernes de 9:00 a
+            18:00 hrs.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#inicio" class="brand brand--footer">Folsch Guitars</a>
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca-de">Acerca de</a>
+        <a href="#guitarra-modular">Toneshift</a>
+        <a href="#modelos-guitarras">Modelos</a>
+        <a href="web/artistas.html">Artistas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="web/privacidad.html">Privacidad</a>
+      </nav>
+      <div class="social-links">
+        <a href="https://www.instagram.com/folschguitars/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/channel/UCXtQvtCIPUrn4WBowj5CB6w" target="_blank"
+          rel="noopener noreferrer">YouTube</a>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> Folsch Guitars. Hechas en Chile.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

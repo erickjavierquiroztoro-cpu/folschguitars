@@ -1,0 +1,16 @@
+# Cabeceras de seguridad (Cloudflare Pages y Netlify leen este archivo tal cual).
+# CSP: solo recursos propios. El único script en línea (la clase "js" del <head>) está permitido por su hash;
+# si cambias ese script, hay que recalcular el hash. hCaptcha y Web3Forms están permitidos para el formulario.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-7Y+dVL7wWixxZ/V3k1pa8dUtwgg2H4jX0Bpbj8iOUWw=' https://js.hcaptcha.com https://*.hcaptcha.com; style-src 'self' https://*.hcaptcha.com; img-src 'self'; font-src 'self'; connect-src 'self' https://api.web3forms.com https://*.hcaptcha.com; frame-src https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# Fuentes e imágenes casi no cambian: caché larga en fuentes y 7 días en el resto de assets.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=604800
